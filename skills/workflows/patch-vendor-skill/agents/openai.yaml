@@ -1,0 +1,5 @@
+interface:
+  display_name: "Patch Vendor Skill"
+  short_description: "Change an upstream skill through its patch"
+policy:
+  allow_implicit_invocation: false

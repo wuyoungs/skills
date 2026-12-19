@@ -1,0 +1,21 @@
+{
+  "name": "wuyoungs-skills",
+  "description": "One maintainer's way of working with agent skills: workflows that compose skills from several sources.",
+  "author": {
+    "name": "Young"
+  },
+  "repository": "https://github.com/wuyoungs/skills",
+  "license": "MIT",
+  "skills": [
+    "./skills/vendor/code-review",
+    "./skills/vendor/in-your-own-words",
+    "./skills/vendor/pr",
+    "./skills/vendor/reframe",
+    "./skills/vendor/sharpen",
+    "./skills/vendor/writing-for-agents",
+    "./skills/workflows/open-pr",
+    "./skills/workflows/patch-vendor-skill",
+    "./skills/workflows/update-vendor-skills",
+    "./skills/workflows/write-workflow"
+  ]
+}

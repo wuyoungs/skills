@@ -1,0 +1,14 @@
+Review standards live in `REVIEW.md`, the root file Claude Code's own code review reads, so both
+reviews judge against one set of standards. Upstream names `CODING_STANDARDS.md`.
+
+--- a/SKILL.md
++++ b/SKILL.md
+@@ -33,7 +33,7 @@
+ 
+ ### 3. Identify the standards sources
+ 
+-Search the repo for every file that documents how code should be written. When `CODING_STANDARDS.md` or `CONTRIBUTING.md` exists, it must be on the list.
++Search the repo for every file that documents how code should be written. When `REVIEW.md` or `CONTRIBUTING.md` exists, it must be on the list.
+ 
+ On top of whatever the repo documents, the Standards axis always carries the **smell baseline** below: a fixed set of Fowler code smells (_Refactoring_, ch.3) that applies even when a repo documents nothing. Two rules bind it:
+ 

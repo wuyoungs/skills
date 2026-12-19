@@ -1,0 +1,14 @@
+{
+  "name": "wuyoungs",
+  "owner": {
+    "name": "Young"
+  },
+  "description": "Young's agent skills, as an installable Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "wuyoungs-skills",
+      "source": "./",
+      "description": "Workflows that compose skills from several sources."
+    }
+  ]
+}

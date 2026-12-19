@@ -1,0 +1,5 @@
+interface:
+  display_name: "Update Vendor Skills"
+  short_description: "Update or add upstream skills"
+policy:
+  allow_implicit_invocation: false
