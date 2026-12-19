@@ -15,20 +15,6 @@ Or as a Claude Code plugin:
 /plugin install wuyoungs-skills@wuyoungs
 ```
 
-## Add an upstream skill to this repo
+## Add or update an upstream skill in this repo
 
-```sh
-cd vendor
-npx skills add <owner>/<repo> --skill <name> -a codex -y
-cd ..
-node scripts/build-skills.mjs
-```
-
-## Update the upstream skills
-
-```sh
-cd vendor
-npx skills update
-cd ..
-node scripts/build-skills.mjs
-```
+Run `/update-vendor-skills` in your agent.
