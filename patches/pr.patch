@@ -1,0 +1,13 @@
+A PR body is written in the project's language. Upstream's template is English and names none.
+
+--- a/SKILL.md
++++ b/SKILL.md
+@@ -36,6 +36,8 @@
+ 
+ Skip all preambles and keep prose brief. Use the user's domain language from `GLOSSARY.md`.
+ 
++Write the body in the project's language, the template's headings and labels included: the language the project's `AGENTS.md` names, else the one the repo's recent PRs use.
++
+ ### Summary
+ 
+ Pick the smallest view that makes the key point clear.

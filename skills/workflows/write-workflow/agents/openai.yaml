@@ -1,0 +1,5 @@
+interface:
+  display_name: "Write Workflow"
+  short_description: "Add a workflow to this skills repo"
+policy:
+  allow_implicit_invocation: false
